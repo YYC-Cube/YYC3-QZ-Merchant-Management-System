@@ -5,8 +5,8 @@
   "private": true,
   "packageManager": "pnpm@10.33.0",
   "scripts": {
-    "build": "next build",
-    "build:static": "mv app/api app/_api_tmp && mv middleware.ts middleware.ts.tmp && BUILD_MODE=static NODE_ENV=production next build; mv app/_api_tmp app/api; mv middleware.ts.tmp middleware.ts",
+    "build": "next build --webpack",
+    "build:static": "mv app/api app/_api_tmp && mv middleware.ts middleware.ts.tmp && BUILD_MODE=static NODE_ENV=production next build --webpack; mv app/_api_tmp app/api; mv middleware.ts.tmp middleware.ts",
     "clean": "rm -rf .next node_modules/.cache tsconfig.tsbuildinfo",
     "clean:all": "rm -rf .next node_modules/.cache tsconfig.tsbuildinfo node_modules && pnpm install",
     "dev": "next dev -p 5001",
