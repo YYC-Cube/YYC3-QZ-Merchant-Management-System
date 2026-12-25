@@ -2,7 +2,6 @@
 
 // cspell:ignore fxaa FXAA msaa MSAA
 
-import * as React from 'react'
 import { useState } from 'react'
 import { Button } from '@/components/ui/button'
 import { Label } from '@/components/ui/label'
